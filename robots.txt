@@ -1,3 +1,8 @@
+# Suchmaschinen duerfen lesen, damit sie das noindex auf jeder Seite sehen und nichts listen.
+User-agent: Googlebot
+User-agent: Bingbot
+Disallow: /mietix-preise/
+
 User-agent: *
 Disallow: /
 
